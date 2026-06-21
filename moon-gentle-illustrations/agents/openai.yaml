@@ -1,0 +1,6 @@
+interface:
+  display_name: "MOON Gentle Illustrations"
+  short_description: "温柔知性的中文 IP 插图与配图工作流助手"
+  default_prompt: "Use $moon-gentle-illustrations to 为这篇中文内容设计并生成几张明月风格的温柔知性 IP 插图。"
+policy:
+  allow_implicit_invocation: true
